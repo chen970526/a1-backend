@@ -1,0 +1,13 @@
+name = "personal-cloud-hub-api"
+main = "src/entry.py"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["python_workers"]
+[[d1_databases]]
+binding = "DB"
+database_name = "personal-cloud-hub-db"
+database_id = "YOUR_D1_DATABASE_ID"
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "personal-cloud-hub-files"
+[triggers]
+crons = ["0 3 * * *"]
